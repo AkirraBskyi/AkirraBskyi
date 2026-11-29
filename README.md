@@ -15,7 +15,7 @@
 | 📈 | [**wsr-strategy-validation**](https://github.com/AkirraBskyi/wsr-strategy-validation) | Swing system on 39 instruments with a multiple-testing check |
 | 📊 | [**asml-dcf-valuation**](https://github.com/AkirraBskyi/asml-dcf-valuation) | ASML three-statement model and DCF in Excel, 4-page report |
 | 🤖 | [**Macro-AI-Agent-for-Claude**](https://github.com/AkirraBskyi/Macro-AI-Agent-for-Claude) | Macro FX pipeline for Claude: data, features, signals |
-| 🔜 | **claude-finance-skills** · **KirillGlass** | Claude skills for traders · macOS-style desktop for Windows |
+| 🔜 | **claude-finance-skills** | Claude skills for traders |
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
